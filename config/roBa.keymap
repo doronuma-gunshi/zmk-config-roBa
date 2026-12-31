@@ -165,7 +165,6 @@
     };
 
     behaviors {
-
         // ESCAPEは2回押しで発火
 
         escape: escape {
@@ -215,6 +214,7 @@
         };
 
         // hold-preferredのlt
+
         lt_hold: lt_hold {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
@@ -239,19 +239,19 @@
 
         SYMBOL_ARROW {
             bindings = <
-&none           &kp LC(F1)  &none    &none   &kp LA(F4)                        &none          &none           &kp UP_ARROW    &none            &none
-&kp LCTRL       &kp F1      &kp F2   &kp F3  &kp F4        &kp F5       &none  &kp PAGE_UP    &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LEFT_WIN
-&kp LEFT_SHIFT  &kp F6      &kp F7   &kp F8  &kp F9        &kp F10      &none  &kp PAGE_DOWN  &kp HOME        &kp COMMA       &kp PERIOD       &kp END
-&none           &kp F11     &kp F12  &none   &kp LEFT_ALT  &none        &none  &none                                                           &none
+&none           &kp LC(F1)  &none    &none   &kp LA(F4)                        &none  &none           &kp UP_ARROW    &none            &none
+&kp LCTRL       &kp F1      &kp F2   &kp F3  &kp F4        &kp F5       &none  &none  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LEFT_WIN
+&kp LEFT_SHIFT  &kp F6      &kp F7   &kp F8  &kp F9        &kp F10      &none  &none  &kp PAGE_UP     &kp HOME        &kp END          &kp PAGE_DOWN
+&none           &kp F11     &kp F12  &none   &kp LEFT_ALT  &none        &none  &none                                                   &none
             >;
         };
 
         FUNC_NUM {
             bindings = <
-&none           &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LEFT_BRACKET  &kp RIGHT_BRACKET                    &kp EQUAL     &kp N7  &kp N8  &kp N9  &mm_tilde
-&kp LCTRL       &kp EXCLAMATION       &kp AT_SIGN            &kp HASH          &kp DOLLAR         &none      &none  &kp PLUS      &kp N4  &kp N5  &kp N6  &mm_colon
-&kp LEFT_SHIFT  &kp PERCENT           &kp CARET              &kp AMPERSAND     &kp BACKSLASH      &none      &none  &kp ASTERISK  &kp N1  &kp N2  &kp N3  &mm_quote
-&none           &none                 &none                  &none             &none              &none      &none  &kp N0                                &none
+&none           &none            &none        &none          &none                         &none                 &none                  &none             &none              &mm_tilde
+&kp LCTRL       &kp EXCLAMATION  &kp AT_SIGN  &kp HASH       &kp DOLLAR  &none      &none  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &mm_colon
+&kp LEFT_SHIFT  &kp PERCENT      &kp CARET    &kp AMPERSAND  &none       &none      &none  &none                 &kp BACKSLASH          &kp COMMA         &kp PERIOD         &mm_quote
+&none           &none            &none        &none          &none       &none      &none  &none                                                                             &none
             >;
         };
 
@@ -275,10 +275,10 @@
 
         SCROLL {
             bindings = <
-&none           &none  &none  &none  &none                     &none  &none  &none  &none  &none
-&kp LCTRL       &none  &none  &none  &none  &trans      &none  &none  &none  &none  &none  &none
-&kp LEFT_SHIFT  &none  &none  &none  &batp  &none       &none  &none  &none  &none  &none  &none
-&none           &none  &none  &none  &none  &none       &none  &none                       &none
+&none           &kp N7  &kp N8  &kp N9  &none                            &none  &none  &none      &none       &mm_tilde
+&kp LCTRL       &kp N4  &kp N5  &kp N6  &kp PLUS      &trans      &none  &none  &none  &none      &none       &trans
+&kp LEFT_SHIFT  &kp N1  &kp N2  &kp N3  &kp ASTERISK  &none       &none  &none  &none  &kp COMMA  &kp PERIOD  &trans
+&none           &none   &none   &kp N0  &kp LEFT_ALT  &none       &none  &none                                &batp
             >;
         };
 
