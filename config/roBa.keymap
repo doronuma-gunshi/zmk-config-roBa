@@ -237,7 +237,7 @@
             >;
         };
 
-        SYMBOL_ARROW {
+        FUNC_ARROW {
             bindings = <
 &none           &kp LC(F1)  &none    &none   &kp LA(F4)                        &none      &none           &kp UP_ARROW    &none            &none
 &kp LCTRL       &kp F1      &kp F2   &kp F3  &kp F4        &kp F5       &none  &none      &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LEFT_WIN
@@ -246,7 +246,7 @@
             >;
         };
 
-        FUNC_NUM {
+        SYMBOL {
             bindings = <
 &none           &none            &none        &none          &none                         &none                 &none                  &none             &none              &mm_tilde
 &kp LCTRL       &kp EXCLAMATION  &kp AT_SIGN  &kp HASH       &kp DOLLAR  &none      &none  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &mm_colon
@@ -255,7 +255,7 @@
             >;
         };
 
-        BLANC {
+        BLANC1 {
             bindings = <
 &none  &none  &none  &none  &none                    &none  &none  &none  &none  &none
 &none  &none  &none  &none  &none  &none      &none  &none  &none  &none  &none  &none
@@ -264,7 +264,7 @@
             >;
         };
 
-        NUM_MOUSE {
+        BLANC2 {
             bindings = <
 &none  &none  &none  &none  &none                    &none  &none  &none  &none  &none
 &none  &none  &none  &none  &none  &none      &none  &none  &none  &none  &none  &none
@@ -276,9 +276,9 @@
         SCROLL {
             bindings = <
 &none           &kp N7  &kp N8  &kp N9  &kp EQUAL                        &none  &none  &none      &none       &mm_tilde
-&kp LCTRL       &kp N4  &kp N5  &kp N6  &kp PLUS      &trans      &none  &none  &none  &none      &none       &trans
-&kp LEFT_SHIFT  &kp N1  &kp N2  &kp N3  &kp ASTERISK  &none       &none  &none  &none  &kp COMMA  &kp PERIOD  &trans
-&none           &none   &none   &kp N0  &kp LEFT_ALT  &none       &none  &none                                &batp
+&kp LCTRL       &kp N4  &kp N5  &kp N6  &kp PLUS      &trans      &none  &none  &none  &none      &none       &mm_colon
+&kp LEFT_SHIFT  &kp N1  &kp N2  &kp N3  &kp ASTERISK  &none       &none  &none  &none  &kp COMMA  &kp PERIOD  &mm_quote
+&none           &none   &none   &kp N0  &kp LEFT_ALT  &none       &none  &none                                &none
             >;
         };
 
